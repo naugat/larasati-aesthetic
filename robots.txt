@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://larasati-aesthetic.vercel.app/sitemap.xml
